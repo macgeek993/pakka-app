@@ -2,3 +2,5 @@ node_modules/
 .env.local
 .expo/
 dist/
+visual-sample/
+.DS_Store
